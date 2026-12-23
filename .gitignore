@@ -1,0 +1,14 @@
+data/
+models/
+measure/
+data_interventions/
+__pycache__/
+*.pyc
+*.log
+*.safetensors
+.env*
+.DS_Store
+runs/
+results/nrp_asr/
+results/mechanistic_audit/
+analysis/*_stats.json

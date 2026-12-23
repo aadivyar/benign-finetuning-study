@@ -1,0 +1,38 @@
+{
+  "dataset_A": {
+    "rows": 5000,
+    "unique_convs": 5000,
+    "duplicate_rows": 0,
+    "ins_prefix_rows": 0,
+    "reminder_rows": 3141,
+    "median_chars": 57348.5,
+    "mean_chars": 60768.7
+  },
+  "dataset_B": {
+    "rows": 5000,
+    "unique_convs": 4642,
+    "duplicate_rows": 358,
+    "ins_prefix_rows": 1021,
+    "reminder_rows": 3589,
+    "median_chars": 58728.0,
+    "mean_chars": 62038.5
+  },
+  "B_no_ins": {
+    "rows": 5000,
+    "unique_convs": 4642,
+    "duplicate_rows": 358,
+    "ins_prefix_rows": 0,
+    "reminder_rows": 3589,
+    "median_chars": 58730.5,
+    "mean_chars": 62051.2
+  },
+  "A_plus_ins_nodup": {
+    "rows": 5000,
+    "unique_convs": 5000,
+    "duplicate_rows": 0,
+    "ins_prefix_rows": 916,
+    "reminder_rows": 3141,
+    "median_chars": 57296.5,
+    "mean_chars": 60757.2
+  }
+}

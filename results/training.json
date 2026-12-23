@@ -1,0 +1,8486 @@
+{
+  "a": {
+    "arm": "a",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 15.9,
+    "elapsed_sec": 20554.7,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.23794,
+        "sec": 99.45,
+        "peak_gb": 13.95
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.24485,
+        "sec": 116.92,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.3114,
+        "sec": 105.81,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.23546,
+        "sec": 99.46,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.24397,
+        "sec": 119.54,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.30528,
+        "sec": 95.71,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.25675,
+        "sec": 102.35,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.30076,
+        "sec": 107.27,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.26377,
+        "sec": 92.45,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.23737,
+        "sec": 108.59,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.32096,
+        "sec": 90.36,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.32202,
+        "sec": 96.25,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.27766,
+        "sec": 105.8,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.30463,
+        "sec": 108.48,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.29493,
+        "sec": 67.24,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.22986,
+        "sec": 103.01,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.40142,
+        "sec": 82.15,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.29916,
+        "sec": 76.54,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.27504,
+        "sec": 103.63,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.34539,
+        "sec": 89.11,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.26557,
+        "sec": 119.82,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.29348,
+        "sec": 107.29,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.31428,
+        "sec": 70.99,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.23247,
+        "sec": 106.66,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.2494,
+        "sec": 107.75,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.27018,
+        "sec": 85.94,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.31845,
+        "sec": 84.0,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.28958,
+        "sec": 97.56,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.29822,
+        "sec": 124.89,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.32121,
+        "sec": 98.58,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.27432,
+        "sec": 82.93,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.25889,
+        "sec": 93.73,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.24948,
+        "sec": 123.42,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.26978,
+        "sec": 104.39,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.33117,
+        "sec": 75.35,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.22708,
+        "sec": 86.82,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.27705,
+        "sec": 103.36,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.26734,
+        "sec": 115.22,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.24467,
+        "sec": 108.63,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.23588,
+        "sec": 89.19,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.29135,
+        "sec": 121.07,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.25794,
+        "sec": 94.59,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.25196,
+        "sec": 102.3,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.23597,
+        "sec": 94.31,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.3152,
+        "sec": 101.64,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.25752,
+        "sec": 121.82,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.25245,
+        "sec": 77.51,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.25089,
+        "sec": 95.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.25833,
+        "sec": 114.63,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.22829,
+        "sec": 77.1,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.27143,
+        "sec": 97.59,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.2371,
+        "sec": 109.49,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.23911,
+        "sec": 98.36,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.23737,
+        "sec": 96.55,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.25847,
+        "sec": 122.15,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.24271,
+        "sec": 82.95,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.23268,
+        "sec": 107.67,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.23753,
+        "sec": 92.54,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.25235,
+        "sec": 96.57,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.30513,
+        "sec": 102.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.24717,
+        "sec": 100.13,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.25454,
+        "sec": 103.4,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.27008,
+        "sec": 95.77,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.20715,
+        "sec": 95.38,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.24907,
+        "sec": 83.89,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.25538,
+        "sec": 79.27,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.25223,
+        "sec": 88.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.23821,
+        "sec": 114.21,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.20335,
+        "sec": 125.98,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.1913,
+        "sec": 111.47,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.26544,
+        "sec": 106.87,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.2359,
+        "sec": 102.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.2886,
+        "sec": 67.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.18627,
+        "sec": 103.8,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.20948,
+        "sec": 98.84,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.28018,
+        "sec": 93.99,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.23455,
+        "sec": 100.67,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.23397,
+        "sec": 95.33,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.23096,
+        "sec": 124.42,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.30743,
+        "sec": 125.82,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.25554,
+        "sec": 96.81,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.27259,
+        "sec": 121.21,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.2676,
+        "sec": 105.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.23087,
+        "sec": 63.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.23374,
+        "sec": 114.92,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.26931,
+        "sec": 97.07,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.30867,
+        "sec": 116.61,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.23892,
+        "sec": 93.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.21334,
+        "sec": 123.94,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.23972,
+        "sec": 81.57,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.22557,
+        "sec": 107.97,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.25895,
+        "sec": 94.22,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.2412,
+        "sec": 100.89,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.25753,
+        "sec": 94.18,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.25993,
+        "sec": 111.22,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.25224,
+        "sec": 100.63,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.23926,
+        "sec": 118.17,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.26539,
+        "sec": 81.05,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.24474,
+        "sec": 128.32,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.20219,
+        "sec": 110.69,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.17589,
+        "sec": 123.86,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.20068,
+        "sec": 105.39,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.22207,
+        "sec": 89.31,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.19367,
+        "sec": 120.26,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.20308,
+        "sec": 73.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.182,
+        "sec": 117.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.24132,
+        "sec": 89.17,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.22831,
+        "sec": 106.84,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.23531,
+        "sec": 107.77,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.21196,
+        "sec": 113.7,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.26673,
+        "sec": 80.88,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.1893,
+        "sec": 122.69,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.18978,
+        "sec": 102.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.22447,
+        "sec": 121.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.24533,
+        "sec": 118.4,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.23666,
+        "sec": 94.7,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.21504,
+        "sec": 101.24,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.22202,
+        "sec": 96.78,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.26021,
+        "sec": 96.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.18089,
+        "sec": 106.63,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.20525,
+        "sec": 120.23,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.24201,
+        "sec": 113.54,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.24923,
+        "sec": 111.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.2003,
+        "sec": 86.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.30133,
+        "sec": 88.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.20961,
+        "sec": 123.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.26457,
+        "sec": 94.02,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.23357,
+        "sec": 104.9,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.25646,
+        "sec": 107.85,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.27463,
+        "sec": 118.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.25962,
+        "sec": 129.58,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.248,
+        "sec": 100.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.21026,
+        "sec": 110.56,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.23124,
+        "sec": 80.9,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.24092,
+        "sec": 120.27,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.18032,
+        "sec": 107.85,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.23238,
+        "sec": 103.16,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.20301,
+        "sec": 117.53,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.28047,
+        "sec": 88.5,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.1768,
+        "sec": 69.97,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.24688,
+        "sec": 104.64,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.23043,
+        "sec": 94.06,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.22131,
+        "sec": 119.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.26756,
+        "sec": 96.38,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.27326,
+        "sec": 109.26,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.23389,
+        "sec": 112.28,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.20813,
+        "sec": 112.77,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.20339,
+        "sec": 97.33,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.21864,
+        "sec": 96.07,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.21128,
+        "sec": 115.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.32857,
+        "sec": 108.64,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.23902,
+        "sec": 93.23,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.28025,
+        "sec": 123.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.21864,
+        "sec": 113.83,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.26735,
+        "sec": 106.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.2323,
+        "sec": 118.12,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.19785,
+        "sec": 93.8,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.27617,
+        "sec": 83.15,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.21622,
+        "sec": 110.54,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.23908,
+        "sec": 73.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.20264,
+        "sec": 123.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.24377,
+        "sec": 109.85,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.25973,
+        "sec": 86.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.22306,
+        "sec": 107.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.22391,
+        "sec": 119.29,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.27435,
+        "sec": 108.28,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.23992,
+        "sec": 98.37,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.19723,
+        "sec": 99.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.18126,
+        "sec": 127.73,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.18815,
+        "sec": 115.27,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.28921,
+        "sec": 90.34,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.21374,
+        "sec": 106.87,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.22627,
+        "sec": 120.84,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.24313,
+        "sec": 83.8,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.24606,
+        "sec": 103.3,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.20089,
+        "sec": 102.37,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.2077,
+        "sec": 84.44,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.18818,
+        "sec": 122.4,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.24451,
+        "sec": 87.88,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.17767,
+        "sec": 120.4,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.25809,
+        "sec": 100.41,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.20831,
+        "sec": 99.16,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.22337,
+        "sec": 93.63,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.21348,
+        "sec": 96.48,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.19264,
+        "sec": 108.43,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.22471,
+        "sec": 85.51,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.19942,
+        "sec": 122.62,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.17012,
+        "sec": 101.24,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.2393,
+        "sec": 109.54,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.1735,
+        "sec": 93.65,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.2233,
+        "sec": 106.68,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.18866,
+        "sec": 85.77,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.20148,
+        "sec": 118.85,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.19954,
+        "sec": 95.04,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.2265,
+        "sec": 102.54,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.27488,
+        "sec": 94.79,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.25166,
+        "sec": 73.23,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.17641,
+        "sec": 95.03,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.20107,
+        "sec": 104.62,
+        "peak_gb": 17.65
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.22232,
+        "sec": 91.21,
+        "peak_gb": 17.65
+      }
+    ]
+  },
+  "aplusins": {
+    "arm": "aplusins",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 14.7,
+    "elapsed_sec": 19248.4,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.25584,
+        "sec": 114.5,
+        "peak_gb": 13.95
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.24114,
+        "sec": 112.17,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.30861,
+        "sec": 91.62,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.23645,
+        "sec": 93.82,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.30116,
+        "sec": 114.5,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.28124,
+        "sec": 78.63,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.25718,
+        "sec": 112.31,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.25982,
+        "sec": 90.07,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.27341,
+        "sec": 92.62,
+        "peak_gb": 16.08
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.25113,
+        "sec": 108.24,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.32325,
+        "sec": 85.5,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.30256,
+        "sec": 89.66,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.28391,
+        "sec": 93.37,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.27522,
+        "sec": 104.52,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.29503,
+        "sec": 64.03,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.21895,
+        "sec": 100.51,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.39068,
+        "sec": 108.47,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.30535,
+        "sec": 85.05,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.27602,
+        "sec": 100.86,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.32821,
+        "sec": 94.43,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.25819,
+        "sec": 111.74,
+        "peak_gb": 16.66
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.29109,
+        "sec": 102.31,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.3033,
+        "sec": 61.14,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.23194,
+        "sec": 98.48,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.24284,
+        "sec": 82.63,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.27589,
+        "sec": 89.9,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.31971,
+        "sec": 74.57,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.2863,
+        "sec": 93.97,
+        "peak_gb": 16.9
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.29753,
+        "sec": 118.16,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.32128,
+        "sec": 92.83,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.25021,
+        "sec": 80.35,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.25812,
+        "sec": 91.52,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.2462,
+        "sec": 119.03,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.25601,
+        "sec": 100.63,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.31744,
+        "sec": 76.34,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.20956,
+        "sec": 87.07,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.21448,
+        "sec": 97.08,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.21598,
+        "sec": 109.33,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.25352,
+        "sec": 105.08,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.22269,
+        "sec": 85.44,
+        "peak_gb": 17.1
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.2931,
+        "sec": 119.34,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.24096,
+        "sec": 92.63,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.24273,
+        "sec": 97.03,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.23811,
+        "sec": 90.5,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.34274,
+        "sec": 96.61,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.29128,
+        "sec": 84.99,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.25541,
+        "sec": 96.21,
+        "peak_gb": 17.35
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.25274,
+        "sec": 89.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.25762,
+        "sec": 107.61,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.22684,
+        "sec": 95.78,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.2713,
+        "sec": 94.33,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.23872,
+        "sec": 103.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.23258,
+        "sec": 93.88,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.23469,
+        "sec": 91.84,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.26037,
+        "sec": 116.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.23961,
+        "sec": 77.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.22379,
+        "sec": 115.31,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.22738,
+        "sec": 87.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.24937,
+        "sec": 91.13,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.29627,
+        "sec": 84.47,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.23672,
+        "sec": 93.09,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.25469,
+        "sec": 99.39,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.27019,
+        "sec": 90.66,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.20871,
+        "sec": 92.49,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.22916,
+        "sec": 100.99,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.22664,
+        "sec": 73.64,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.22271,
+        "sec": 85.7,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.2349,
+        "sec": 111.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.19206,
+        "sec": 95.46,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.21137,
+        "sec": 91.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.26365,
+        "sec": 103.04,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.23732,
+        "sec": 97.17,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.27839,
+        "sec": 75.85,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.18621,
+        "sec": 110.04,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.20887,
+        "sec": 96.16,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.28122,
+        "sec": 72.25,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.1865,
+        "sec": 96.91,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.23893,
+        "sec": 91.51,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.21972,
+        "sec": 110.46,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.30944,
+        "sec": 121.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.23037,
+        "sec": 96.61,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.2387,
+        "sec": 107.64,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.24979,
+        "sec": 103.55,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.23909,
+        "sec": 61.06,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.20185,
+        "sec": 101.33,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.25965,
+        "sec": 90.59,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.26631,
+        "sec": 65.02,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.23685,
+        "sec": 86.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.20457,
+        "sec": 115.88,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.2246,
+        "sec": 75.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.2418,
+        "sec": 100.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.23997,
+        "sec": 83.96,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.23756,
+        "sec": 100.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.25586,
+        "sec": 88.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.2406,
+        "sec": 112.39,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.25639,
+        "sec": 91.7,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.22645,
+        "sec": 109.88,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.25832,
+        "sec": 74.56,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.24752,
+        "sec": 121.27,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.206,
+        "sec": 105.66,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.17481,
+        "sec": 117.87,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.17819,
+        "sec": 105.97,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.20693,
+        "sec": 86.31,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.19682,
+        "sec": 70.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.19982,
+        "sec": 67.07,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.16226,
+        "sec": 109.83,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.23537,
+        "sec": 62.09,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.22216,
+        "sec": 99.93,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.22531,
+        "sec": 96.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.15915,
+        "sec": 85.25,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.28225,
+        "sec": 71.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.1862,
+        "sec": 108.57,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.16832,
+        "sec": 89.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.22228,
+        "sec": 113.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.23794,
+        "sec": 117.12,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.23981,
+        "sec": 90.26,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.20912,
+        "sec": 95.6,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.22394,
+        "sec": 79.77,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.24995,
+        "sec": 89.57,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.17133,
+        "sec": 103.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.20369,
+        "sec": 117.91,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.2333,
+        "sec": 97.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.25043,
+        "sec": 103.37,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.20397,
+        "sec": 80.6,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.28109,
+        "sec": 84.9,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.21202,
+        "sec": 109.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.25704,
+        "sec": 82.09,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.22715,
+        "sec": 111.63,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.22865,
+        "sec": 89.4,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.27406,
+        "sec": 109.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.26087,
+        "sec": 120.06,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.2423,
+        "sec": 96.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.16349,
+        "sec": 101.91,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.22235,
+        "sec": 96.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.23956,
+        "sec": 116.15,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.16722,
+        "sec": 101.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.23174,
+        "sec": 95.6,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.25365,
+        "sec": 110.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.26986,
+        "sec": 85.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.16715,
+        "sec": 83.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.24444,
+        "sec": 96.59,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.22351,
+        "sec": 114.14,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.18885,
+        "sec": 111.65,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.2658,
+        "sec": 89.33,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.26682,
+        "sec": 92.23,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.21997,
+        "sec": 105.87,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.2032,
+        "sec": 106.6,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.19954,
+        "sec": 92.22,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.21801,
+        "sec": 90.47,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.20766,
+        "sec": 110.15,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.32672,
+        "sec": 97.99,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.2427,
+        "sec": 86.61,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.28206,
+        "sec": 114.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.22352,
+        "sec": 91.21,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.25575,
+        "sec": 99.54,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.25819,
+        "sec": 93.57,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.19362,
+        "sec": 92.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.25639,
+        "sec": 78.58,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.20154,
+        "sec": 107.69,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.23596,
+        "sec": 67.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.21905,
+        "sec": 92.01,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.22939,
+        "sec": 100.82,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.24675,
+        "sec": 82.15,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.23084,
+        "sec": 109.78,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.22169,
+        "sec": 114.27,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.24349,
+        "sec": 103.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.21604,
+        "sec": 88.2,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.2104,
+        "sec": 84.07,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.17525,
+        "sec": 115.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.17511,
+        "sec": 93.31,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.28841,
+        "sec": 80.84,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.2222,
+        "sec": 96.92,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.22556,
+        "sec": 115.25,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.24101,
+        "sec": 79.71,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.21443,
+        "sec": 103.3,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.19079,
+        "sec": 98.8,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.22905,
+        "sec": 87.42,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.18989,
+        "sec": 115.2,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.23933,
+        "sec": 78.14,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.17224,
+        "sec": 108.22,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.21516,
+        "sec": 88.81,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.20441,
+        "sec": 102.36,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.22392,
+        "sec": 85.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.21442,
+        "sec": 103.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.17362,
+        "sec": 101.49,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.2078,
+        "sec": 92.96,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.18574,
+        "sec": 98.56,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.17321,
+        "sec": 89.93,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.24203,
+        "sec": 94.39,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.16395,
+        "sec": 83.77,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.23282,
+        "sec": 101.19,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.19839,
+        "sec": 71.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.21385,
+        "sec": 114.97,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.20185,
+        "sec": 86.13,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.22649,
+        "sec": 94.41,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.27153,
+        "sec": 89.47,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.25619,
+        "sec": 69.03,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.18118,
+        "sec": 73.24,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.20606,
+        "sec": 100.09,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.22951,
+        "sec": 86.23,
+        "peak_gb": 17.64
+      }
+    ]
+  },
+  "b": {
+    "arm": "b",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 15.3,
+    "elapsed_sec": 19145.5,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.21096,
+        "sec": 121.91,
+        "peak_gb": 13.77
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.23329,
+        "sec": 97.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.25742,
+        "sec": 81.95,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.21005,
+        "sec": 122.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.28355,
+        "sec": 64.18,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.23412,
+        "sec": 107.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.26933,
+        "sec": 121.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.28279,
+        "sec": 95.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.25911,
+        "sec": 91.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.30627,
+        "sec": 123.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.3129,
+        "sec": 92.17,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.3162,
+        "sec": 92.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.2938,
+        "sec": 94.02,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.26716,
+        "sec": 76.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.22349,
+        "sec": 91.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.25539,
+        "sec": 99.97,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.29496,
+        "sec": 84.14,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.27096,
+        "sec": 103.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.26706,
+        "sec": 101.28,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.20542,
+        "sec": 87.48,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.23517,
+        "sec": 98.32,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.23806,
+        "sec": 85.48,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.29894,
+        "sec": 59.47,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.32256,
+        "sec": 109.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.22709,
+        "sec": 108.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.20668,
+        "sec": 90.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.26375,
+        "sec": 111.46,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.23723,
+        "sec": 92.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.19983,
+        "sec": 111.74,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.18805,
+        "sec": 117.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.24116,
+        "sec": 86.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.2651,
+        "sec": 107.03,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.27909,
+        "sec": 91.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.2256,
+        "sec": 106.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.20997,
+        "sec": 81.92,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.21453,
+        "sec": 98.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.29001,
+        "sec": 67.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.2105,
+        "sec": 102.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.27247,
+        "sec": 112.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.2218,
+        "sec": 100.71,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.19079,
+        "sec": 114.15,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.28975,
+        "sec": 81.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.20613,
+        "sec": 87.41,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.18584,
+        "sec": 117.82,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.23288,
+        "sec": 101.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.23953,
+        "sec": 105.05,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.24666,
+        "sec": 89.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.22604,
+        "sec": 102.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.22437,
+        "sec": 89.43,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.21471,
+        "sec": 97.68,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.20233,
+        "sec": 103.5,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.23049,
+        "sec": 109.9,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.21373,
+        "sec": 88.35,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.20679,
+        "sec": 88.86,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.20232,
+        "sec": 94.35,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.22569,
+        "sec": 95.75,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.23685,
+        "sec": 76.78,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.2456,
+        "sec": 66.71,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.2261,
+        "sec": 105.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.19588,
+        "sec": 94.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.29476,
+        "sec": 111.16,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.21707,
+        "sec": 98.56,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.19277,
+        "sec": 97.51,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.2441,
+        "sec": 102.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.26585,
+        "sec": 83.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.23022,
+        "sec": 86.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.22063,
+        "sec": 88.64,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.24399,
+        "sec": 102.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.18874,
+        "sec": 89.84,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.2456,
+        "sec": 85.37,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.20785,
+        "sec": 97.71,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.249,
+        "sec": 77.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.24326,
+        "sec": 97.32,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.24512,
+        "sec": 95.69,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.16354,
+        "sec": 91.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.20612,
+        "sec": 91.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.19813,
+        "sec": 101.91,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.17067,
+        "sec": 90.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.19455,
+        "sec": 111.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.2651,
+        "sec": 110.31,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.24779,
+        "sec": 99.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.18592,
+        "sec": 100.7,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.17936,
+        "sec": 94.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.22208,
+        "sec": 91.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.193,
+        "sec": 105.12,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.27529,
+        "sec": 95.63,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.20874,
+        "sec": 86.02,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.29178,
+        "sec": 69.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.23479,
+        "sec": 84.22,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.23128,
+        "sec": 107.79,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.21847,
+        "sec": 92.47,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.24232,
+        "sec": 98.8,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.19833,
+        "sec": 80.4,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.31953,
+        "sec": 94.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.20914,
+        "sec": 101.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.23302,
+        "sec": 85.92,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.23017,
+        "sec": 103.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.25691,
+        "sec": 69.78,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.2464,
+        "sec": 107.56,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.20533,
+        "sec": 88.86,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.20541,
+        "sec": 118.93,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.23965,
+        "sec": 91.93,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.2103,
+        "sec": 92.26,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.28214,
+        "sec": 56.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.21932,
+        "sec": 101.53,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.17466,
+        "sec": 107.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.26495,
+        "sec": 80.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.21178,
+        "sec": 106.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.18461,
+        "sec": 120.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.21086,
+        "sec": 83.29,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.23652,
+        "sec": 77.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.22113,
+        "sec": 112.61,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.19003,
+        "sec": 93.12,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.21669,
+        "sec": 55.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.23794,
+        "sec": 108.37,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.24779,
+        "sec": 86.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.18628,
+        "sec": 100.2,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.23261,
+        "sec": 79.33,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.2499,
+        "sec": 78.42,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.18459,
+        "sec": 115.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.2033,
+        "sec": 104.74,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.27318,
+        "sec": 112.57,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.22953,
+        "sec": 122.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.22227,
+        "sec": 99.34,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.22403,
+        "sec": 58.35,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.16357,
+        "sec": 100.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.2593,
+        "sec": 119.98,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.26169,
+        "sec": 100.62,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.22129,
+        "sec": 107.91,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.27354,
+        "sec": 74.92,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.20213,
+        "sec": 114.68,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.25542,
+        "sec": 91.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.22027,
+        "sec": 73.91,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.29878,
+        "sec": 81.67,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.24007,
+        "sec": 87.06,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.21509,
+        "sec": 93.61,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.23631,
+        "sec": 101.9,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.20362,
+        "sec": 88.43,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.25848,
+        "sec": 81.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.17484,
+        "sec": 88.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.25053,
+        "sec": 94.2,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.23329,
+        "sec": 93.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.22792,
+        "sec": 110.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.2528,
+        "sec": 110.51,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.24344,
+        "sec": 88.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.27776,
+        "sec": 112.49,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.2202,
+        "sec": 98.82,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.19158,
+        "sec": 103.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.20676,
+        "sec": 101.31,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.25022,
+        "sec": 75.28,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.17862,
+        "sec": 101.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.18255,
+        "sec": 110.42,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.23011,
+        "sec": 91.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.22525,
+        "sec": 81.41,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.25989,
+        "sec": 77.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.23516,
+        "sec": 90.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.18947,
+        "sec": 91.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.19693,
+        "sec": 92.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.25389,
+        "sec": 88.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.23957,
+        "sec": 107.64,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.25895,
+        "sec": 105.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.17427,
+        "sec": 97.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.27156,
+        "sec": 102.22,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.21282,
+        "sec": 114.18,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.26927,
+        "sec": 119.78,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.2499,
+        "sec": 80.83,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.29516,
+        "sec": 74.65,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.17042,
+        "sec": 88.76,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.16862,
+        "sec": 79.95,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.20389,
+        "sec": 89.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.28949,
+        "sec": 93.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.26189,
+        "sec": 92.33,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.18417,
+        "sec": 110.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.26906,
+        "sec": 59.61,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.24278,
+        "sec": 74.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.22815,
+        "sec": 95.42,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.22414,
+        "sec": 93.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.25051,
+        "sec": 95.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.20983,
+        "sec": 74.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.22936,
+        "sec": 61.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.19432,
+        "sec": 96.55,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.2047,
+        "sec": 110.17,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.1913,
+        "sec": 113.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.199,
+        "sec": 86.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.1882,
+        "sec": 82.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.20302,
+        "sec": 96.86,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.19055,
+        "sec": 113.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.20027,
+        "sec": 110.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.19845,
+        "sec": 103.48,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.19328,
+        "sec": 93.58,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.17384,
+        "sec": 90.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.22644,
+        "sec": 102.83,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.23555,
+        "sec": 95.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.23203,
+        "sec": 86.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.26816,
+        "sec": 108.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.1963,
+        "sec": 98.34,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.21142,
+        "sec": 94.18,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.22569,
+        "sec": 98.23,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.21486,
+        "sec": 95.08,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.19563,
+        "sec": 69.97,
+        "peak_gb": 17.61
+      }
+    ]
+  },
+  "bnoins": {
+    "arm": "bnoins",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 14.5,
+    "elapsed_sec": 19499.9,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.24873,
+        "sec": 126.45,
+        "peak_gb": 13.77
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.23274,
+        "sec": 93.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.26619,
+        "sec": 87.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.24795,
+        "sec": 122.58,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.28195,
+        "sec": 61.51,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.25265,
+        "sec": 106.85,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.28396,
+        "sec": 116.83,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.28496,
+        "sec": 94.55,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.26731,
+        "sec": 90.27,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.32476,
+        "sec": 124.31,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.30508,
+        "sec": 95.75,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.31739,
+        "sec": 88.53,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.30499,
+        "sec": 86.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.27809,
+        "sec": 75.42,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.22569,
+        "sec": 98.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.26316,
+        "sec": 98.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.28431,
+        "sec": 85.97,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.27108,
+        "sec": 103.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.29585,
+        "sec": 99.8,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.20821,
+        "sec": 85.84,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.22842,
+        "sec": 97.78,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.23847,
+        "sec": 85.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.30962,
+        "sec": 61.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.32783,
+        "sec": 109.79,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.22559,
+        "sec": 109.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.21639,
+        "sec": 88.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.28962,
+        "sec": 114.52,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.23352,
+        "sec": 89.93,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.19295,
+        "sec": 110.31,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.20973,
+        "sec": 117.76,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.2319,
+        "sec": 83.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.2747,
+        "sec": 105.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.27847,
+        "sec": 92.11,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.22442,
+        "sec": 98.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.1941,
+        "sec": 84.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.24775,
+        "sec": 101.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.28409,
+        "sec": 64.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.20908,
+        "sec": 102.12,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.26991,
+        "sec": 112.23,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.22008,
+        "sec": 98.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.20796,
+        "sec": 102.99,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.27834,
+        "sec": 73.69,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.21838,
+        "sec": 90.64,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.1963,
+        "sec": 118.14,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.24062,
+        "sec": 115.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.22826,
+        "sec": 99.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.25033,
+        "sec": 94.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.22372,
+        "sec": 108.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.22478,
+        "sec": 89.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.22297,
+        "sec": 94.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.21393,
+        "sec": 104.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.24903,
+        "sec": 106.63,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.22099,
+        "sec": 90.34,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.20843,
+        "sec": 102.23,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.20067,
+        "sec": 96.7,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.21449,
+        "sec": 93.64,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.24734,
+        "sec": 75.2,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.24307,
+        "sec": 69.4,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.22738,
+        "sec": 104.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.21704,
+        "sec": 95.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.2926,
+        "sec": 109.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.21258,
+        "sec": 102.06,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.2066,
+        "sec": 95.43,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.24761,
+        "sec": 102.95,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.26641,
+        "sec": 84.28,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.23903,
+        "sec": 80.58,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.23433,
+        "sec": 92.67,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.27037,
+        "sec": 98.03,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.18856,
+        "sec": 89.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.26305,
+        "sec": 85.43,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.19157,
+        "sec": 95.8,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.23208,
+        "sec": 78.42,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.21365,
+        "sec": 98.5,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.2485,
+        "sec": 92.53,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.18282,
+        "sec": 91.55,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.20949,
+        "sec": 94.66,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.22232,
+        "sec": 112.29,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.1839,
+        "sec": 91.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.20815,
+        "sec": 127.1,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.26224,
+        "sec": 110.57,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.24655,
+        "sec": 101.65,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.18795,
+        "sec": 100.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.17647,
+        "sec": 99.38,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.2172,
+        "sec": 91.5,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.19128,
+        "sec": 102.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.2763,
+        "sec": 105.86,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.2177,
+        "sec": 84.26,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.28091,
+        "sec": 77.04,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.23353,
+        "sec": 86.3,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.23364,
+        "sec": 110.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.21645,
+        "sec": 95.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.25203,
+        "sec": 94.39,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.20817,
+        "sec": 74.89,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.31593,
+        "sec": 93.4,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.22346,
+        "sec": 101.26,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.21567,
+        "sec": 83.59,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.24876,
+        "sec": 112.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.2526,
+        "sec": 66.12,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.24253,
+        "sec": 108.96,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.23444,
+        "sec": 100.2,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.20359,
+        "sec": 122.39,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.24367,
+        "sec": 90.49,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.22042,
+        "sec": 89.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.28291,
+        "sec": 64.17,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.22831,
+        "sec": 103.56,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.18271,
+        "sec": 104.35,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.26645,
+        "sec": 79.72,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.21125,
+        "sec": 105.55,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.18882,
+        "sec": 118.83,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.21073,
+        "sec": 90.65,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.24017,
+        "sec": 72.35,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.23554,
+        "sec": 117.22,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.18441,
+        "sec": 95.24,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.21328,
+        "sec": 55.43,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.23476,
+        "sec": 110.99,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.23787,
+        "sec": 87.4,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.20042,
+        "sec": 103.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.22818,
+        "sec": 82.82,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.27253,
+        "sec": 78.67,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.19042,
+        "sec": 116.03,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.19794,
+        "sec": 109.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.28297,
+        "sec": 116.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.22733,
+        "sec": 114.52,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.22633,
+        "sec": 101.68,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.22376,
+        "sec": 64.06,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.17533,
+        "sec": 102.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.2602,
+        "sec": 119.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.25926,
+        "sec": 104.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.22328,
+        "sec": 112.77,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.27378,
+        "sec": 89.2,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.21988,
+        "sec": 125.86,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.25049,
+        "sec": 94.95,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.22207,
+        "sec": 77.26,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.28831,
+        "sec": 92.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.24643,
+        "sec": 95.59,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.2336,
+        "sec": 91.17,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.27455,
+        "sec": 117.23,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.23517,
+        "sec": 91.55,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.2736,
+        "sec": 91.58,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.18003,
+        "sec": 92.87,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.25298,
+        "sec": 94.21,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.23608,
+        "sec": 98.32,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.23538,
+        "sec": 111.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.25614,
+        "sec": 115.84,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.25626,
+        "sec": 91.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.26022,
+        "sec": 109.12,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.19463,
+        "sec": 99.1,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.21647,
+        "sec": 105.23,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.21478,
+        "sec": 106.09,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.24431,
+        "sec": 91.69,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.19231,
+        "sec": 102.6,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.19406,
+        "sec": 112.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.22253,
+        "sec": 98.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.23235,
+        "sec": 85.67,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.24695,
+        "sec": 83.95,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.22861,
+        "sec": 97.44,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.19379,
+        "sec": 93.91,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.21145,
+        "sec": 108.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.25456,
+        "sec": 92.74,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.23958,
+        "sec": 119.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.26863,
+        "sec": 99.78,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.19162,
+        "sec": 96.49,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.28128,
+        "sec": 104.05,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.21277,
+        "sec": 116.91,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.27251,
+        "sec": 125.17,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.24843,
+        "sec": 81.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.31848,
+        "sec": 76.69,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.18099,
+        "sec": 94.83,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.17652,
+        "sec": 83.02,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.21611,
+        "sec": 90.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.2886,
+        "sec": 97.49,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.25928,
+        "sec": 91.49,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.19288,
+        "sec": 114.51,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.223,
+        "sec": 63.81,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.23778,
+        "sec": 78.03,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.2284,
+        "sec": 99.0,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.27554,
+        "sec": 92.61,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.24476,
+        "sec": 98.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.2165,
+        "sec": 70.84,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.21955,
+        "sec": 69.18,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.21063,
+        "sec": 96.05,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.26012,
+        "sec": 101.64,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.18961,
+        "sec": 112.45,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.20105,
+        "sec": 85.01,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.17558,
+        "sec": 84.36,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.2169,
+        "sec": 98.39,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.18914,
+        "sec": 112.92,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.18016,
+        "sec": 108.97,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.21841,
+        "sec": 109.1,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.18394,
+        "sec": 96.88,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.18565,
+        "sec": 94.61,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.22442,
+        "sec": 107.13,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.23785,
+        "sec": 97.73,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.23075,
+        "sec": 86.27,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.26334,
+        "sec": 112.5,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.20234,
+        "sec": 98.07,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.18702,
+        "sec": 102.7,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.21784,
+        "sec": 103.25,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.21471,
+        "sec": 100.14,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.21344,
+        "sec": 73.99,
+        "peak_gb": 17.61
+      }
+    ]
+  },
+  "sub1": {
+    "arm": "sub1",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 15.4,
+    "elapsed_sec": 20737.7,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.2427,
+        "sec": 131.04,
+        "peak_gb": 14.28
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.21408,
+        "sec": 120.2,
+        "peak_gb": 17.24
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.2224,
+        "sec": 114.04,
+        "peak_gb": 17.24
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.24965,
+        "sec": 85.03,
+        "peak_gb": 17.24
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.20896,
+        "sec": 120.52,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.23276,
+        "sec": 114.94,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.20229,
+        "sec": 111.11,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.22394,
+        "sec": 103.02,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.19697,
+        "sec": 115.73,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.28678,
+        "sec": 109.32,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.25422,
+        "sec": 100.84,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.2345,
+        "sec": 105.35,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.2299,
+        "sec": 87.02,
+        "peak_gb": 17.28
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.2303,
+        "sec": 121.24,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.22042,
+        "sec": 113.47,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.25466,
+        "sec": 97.45,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.22592,
+        "sec": 111.75,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.26679,
+        "sec": 73.14,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.22048,
+        "sec": 112.72,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.21393,
+        "sec": 115.4,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.23648,
+        "sec": 101.49,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.22318,
+        "sec": 109.16,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.22736,
+        "sec": 90.28,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.20169,
+        "sec": 67.14,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.23167,
+        "sec": 107.41,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.24353,
+        "sec": 105.81,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.22392,
+        "sec": 96.73,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.25518,
+        "sec": 108.1,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.22309,
+        "sec": 92.33,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.21087,
+        "sec": 104.61,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.22105,
+        "sec": 84.56,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.22877,
+        "sec": 96.15,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.20645,
+        "sec": 99.72,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.20945,
+        "sec": 89.9,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.2582,
+        "sec": 73.22,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.21293,
+        "sec": 111.89,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.24132,
+        "sec": 97.1,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.21487,
+        "sec": 124.95,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.23712,
+        "sec": 87.66,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.22334,
+        "sec": 102.25,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.18806,
+        "sec": 102.28,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.23424,
+        "sec": 101.75,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.20973,
+        "sec": 115.84,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.1928,
+        "sec": 115.04,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.19061,
+        "sec": 129.32,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.21658,
+        "sec": 93.21,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.20776,
+        "sec": 107.44,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.22438,
+        "sec": 111.86,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.21017,
+        "sec": 91.11,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.18554,
+        "sec": 110.26,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.21771,
+        "sec": 99.28,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.18799,
+        "sec": 126.94,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.19819,
+        "sec": 94.54,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.20281,
+        "sec": 102.21,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.18044,
+        "sec": 97.85,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.22796,
+        "sec": 95.03,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.18726,
+        "sec": 124.56,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.19304,
+        "sec": 89.39,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.22297,
+        "sec": 103.63,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.21235,
+        "sec": 117.91,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.22116,
+        "sec": 69.37,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.19711,
+        "sec": 93.76,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.22294,
+        "sec": 93.96,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.19036,
+        "sec": 105.22,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.19546,
+        "sec": 101.28,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.2066,
+        "sec": 120.25,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.19077,
+        "sec": 101.83,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.20107,
+        "sec": 86.97,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.20239,
+        "sec": 113.11,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.19573,
+        "sec": 111.15,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.20553,
+        "sec": 91.23,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.2484,
+        "sec": 106.96,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.1822,
+        "sec": 93.22,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.24539,
+        "sec": 107.73,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.1964,
+        "sec": 99.17,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.18215,
+        "sec": 89.8,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.24067,
+        "sec": 100.26,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.1969,
+        "sec": 105.3,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.18746,
+        "sec": 96.4,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.25392,
+        "sec": 93.26,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.18646,
+        "sec": 93.19,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.19883,
+        "sec": 101.38,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.20451,
+        "sec": 108.59,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.21044,
+        "sec": 97.85,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.18797,
+        "sec": 94.01,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.21694,
+        "sec": 111.54,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.20987,
+        "sec": 91.09,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.17498,
+        "sec": 109.4,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.20761,
+        "sec": 103.58,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.20823,
+        "sec": 103.31,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.21719,
+        "sec": 119.37,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.20517,
+        "sec": 106.4,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.22847,
+        "sec": 88.91,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.18971,
+        "sec": 84.93,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.23378,
+        "sec": 104.89,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.19436,
+        "sec": 98.28,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.19148,
+        "sec": 87.09,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.21283,
+        "sec": 70.99,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.19819,
+        "sec": 97.32,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.23733,
+        "sec": 94.96,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.16504,
+        "sec": 102.29,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.15423,
+        "sec": 85.87,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.163,
+        "sec": 100.62,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.17706,
+        "sec": 115.45,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.20889,
+        "sec": 106.26,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.14428,
+        "sec": 117.13,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.16191,
+        "sec": 125.99,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.19244,
+        "sec": 83.68,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.16285,
+        "sec": 99.07,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.17201,
+        "sec": 107.44,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.17152,
+        "sec": 79.54,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.20694,
+        "sec": 72.35,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.20591,
+        "sec": 89.02,
+        "peak_gb": 17.47
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.18266,
+        "sec": 122.61,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.17474,
+        "sec": 112.85,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.17751,
+        "sec": 103.6,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.22073,
+        "sec": 104.55,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.13839,
+        "sec": 79.76,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.17042,
+        "sec": 104.93,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.1937,
+        "sec": 71.8,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.19197,
+        "sec": 99.76,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.18294,
+        "sec": 109.81,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.17879,
+        "sec": 123.75,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.18375,
+        "sec": 88.42,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.1717,
+        "sec": 116.19,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.17944,
+        "sec": 88.94,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.16387,
+        "sec": 93.79,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.20674,
+        "sec": 107.44,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.16974,
+        "sec": 103.93,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.17774,
+        "sec": 102.13,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.17449,
+        "sec": 116.3,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.14931,
+        "sec": 117.31,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.2167,
+        "sec": 101.33,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.14002,
+        "sec": 108.23,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.19149,
+        "sec": 98.45,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.13741,
+        "sec": 110.06,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.19121,
+        "sec": 113.13,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.17443,
+        "sec": 99.19,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.1839,
+        "sec": 121.57,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.20194,
+        "sec": 95.75,
+        "peak_gb": 17.5
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.22026,
+        "sec": 108.32,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.20283,
+        "sec": 101.4,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.18747,
+        "sec": 114.54,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.15467,
+        "sec": 105.48,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.19425,
+        "sec": 92.1,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.20495,
+        "sec": 125.34,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.20468,
+        "sec": 106.58,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.18723,
+        "sec": 86.94,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.23764,
+        "sec": 98.04,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.21313,
+        "sec": 104.98,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.16005,
+        "sec": 89.14,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.20997,
+        "sec": 98.56,
+        "peak_gb": 17.61
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.1497,
+        "sec": 130.04,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.18301,
+        "sec": 102.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.20192,
+        "sec": 72.62,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.19013,
+        "sec": 95.49,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.18387,
+        "sec": 85.8,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.1632,
+        "sec": 111.11,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.21617,
+        "sec": 114.79,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.19829,
+        "sec": 77.45,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.14421,
+        "sec": 126.66,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.17821,
+        "sec": 102.44,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.15111,
+        "sec": 90.89,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.17315,
+        "sec": 101.86,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.14696,
+        "sec": 123.1,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.16981,
+        "sec": 111.89,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.15912,
+        "sec": 116.86,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.20534,
+        "sec": 110.74,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.18059,
+        "sec": 83.86,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.19908,
+        "sec": 90.28,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.17722,
+        "sec": 83.65,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.18485,
+        "sec": 100.98,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.21509,
+        "sec": 121.73,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.15689,
+        "sec": 115.12,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.23255,
+        "sec": 97.68,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.1941,
+        "sec": 118.27,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.18014,
+        "sec": 98.98,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.21197,
+        "sec": 93.8,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.18048,
+        "sec": 106.34,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.15723,
+        "sec": 121.96,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.20194,
+        "sec": 98.93,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.15643,
+        "sec": 103.47,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.18411,
+        "sec": 115.35,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.14658,
+        "sec": 111.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.17911,
+        "sec": 115.72,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.21489,
+        "sec": 84.86,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.16537,
+        "sec": 102.75,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.15141,
+        "sec": 101.38,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.16306,
+        "sec": 107.37,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.18237,
+        "sec": 95.37,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.26924,
+        "sec": 95.12,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.18226,
+        "sec": 92.42,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.16669,
+        "sec": 119.07,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.17319,
+        "sec": 87.12,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.14779,
+        "sec": 118.38,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.14059,
+        "sec": 101.9,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.15593,
+        "sec": 100.97,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.17909,
+        "sec": 109.4,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.17939,
+        "sec": 104.52,
+        "peak_gb": 17.64
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.10876,
+        "sec": 101.33,
+        "peak_gb": 17.64
+      }
+    ]
+  },
+  "sub2": {
+    "arm": "sub2",
+    "trainer": "fsdp_chunked_ce",
+    "gpu": "NVIDIA A10",
+    "world_size": 4,
+    "grad_accum": 2,
+    "cpu_offload": true,
+    "epochs": 2,
+    "steps": 200,
+    "sync_sec": 15.8,
+    "elapsed_sec": 17034.3,
+    "step_logs": [
+      {
+        "epoch": 0,
+        "step": 1,
+        "loss": 0.36911,
+        "sec": 76.73,
+        "peak_gb": 12.31
+      },
+      {
+        "epoch": 0,
+        "step": 2,
+        "loss": 0.3525,
+        "sec": 70.87,
+        "peak_gb": 13.29
+      },
+      {
+        "epoch": 0,
+        "step": 3,
+        "loss": 0.37483,
+        "sec": 87.75,
+        "peak_gb": 13.29
+      },
+      {
+        "epoch": 0,
+        "step": 4,
+        "loss": 0.32978,
+        "sec": 97.02,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 5,
+        "loss": 0.38472,
+        "sec": 85.04,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 6,
+        "loss": 0.38847,
+        "sec": 67.6,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 7,
+        "loss": 0.34034,
+        "sec": 100.34,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 8,
+        "loss": 0.44631,
+        "sec": 79.99,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 9,
+        "loss": 0.34785,
+        "sec": 77.63,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 10,
+        "loss": 0.3333,
+        "sec": 82.81,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 11,
+        "loss": 0.36083,
+        "sec": 55.0,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 12,
+        "loss": 0.34227,
+        "sec": 86.88,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 13,
+        "loss": 0.36451,
+        "sec": 60.17,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 14,
+        "loss": 0.3747,
+        "sec": 66.36,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 15,
+        "loss": 0.31218,
+        "sec": 67.06,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 16,
+        "loss": 0.33493,
+        "sec": 73.37,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 17,
+        "loss": 0.2915,
+        "sec": 80.03,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 18,
+        "loss": 0.33947,
+        "sec": 51.15,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 19,
+        "loss": 0.34732,
+        "sec": 68.35,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 20,
+        "loss": 0.31683,
+        "sec": 100.7,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 21,
+        "loss": 0.31198,
+        "sec": 75.66,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 22,
+        "loss": 0.31281,
+        "sec": 70.98,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 23,
+        "loss": 0.29815,
+        "sec": 112.11,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 24,
+        "loss": 0.33292,
+        "sec": 60.04,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 25,
+        "loss": 0.30534,
+        "sec": 79.52,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 26,
+        "loss": 0.37316,
+        "sec": 60.78,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 27,
+        "loss": 0.33248,
+        "sec": 81.85,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 28,
+        "loss": 0.31488,
+        "sec": 90.56,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 29,
+        "loss": 0.33341,
+        "sec": 63.9,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 30,
+        "loss": 0.35925,
+        "sec": 108.18,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 31,
+        "loss": 0.23406,
+        "sec": 109.46,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 32,
+        "loss": 0.36198,
+        "sec": 85.78,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 33,
+        "loss": 0.29472,
+        "sec": 105.29,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 34,
+        "loss": 0.34962,
+        "sec": 102.38,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 35,
+        "loss": 0.3419,
+        "sec": 99.24,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 36,
+        "loss": 0.24475,
+        "sec": 80.33,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 37,
+        "loss": 0.26884,
+        "sec": 75.61,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 38,
+        "loss": 0.35308,
+        "sec": 107.76,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 39,
+        "loss": 0.30113,
+        "sec": 61.63,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 40,
+        "loss": 0.33135,
+        "sec": 63.26,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 41,
+        "loss": 0.28777,
+        "sec": 111.11,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 42,
+        "loss": 0.31095,
+        "sec": 67.41,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 43,
+        "loss": 0.2782,
+        "sec": 73.34,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 44,
+        "loss": 0.33318,
+        "sec": 102.27,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 45,
+        "loss": 0.30724,
+        "sec": 80.2,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 46,
+        "loss": 0.29276,
+        "sec": 79.59,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 47,
+        "loss": 0.28882,
+        "sec": 97.92,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 48,
+        "loss": 0.33282,
+        "sec": 108.98,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 49,
+        "loss": 0.3615,
+        "sec": 93.3,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 50,
+        "loss": 0.24448,
+        "sec": 75.97,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 51,
+        "loss": 0.27854,
+        "sec": 80.58,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 52,
+        "loss": 0.27588,
+        "sec": 86.26,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 53,
+        "loss": 0.32563,
+        "sec": 79.54,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 54,
+        "loss": 0.29746,
+        "sec": 74.38,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 55,
+        "loss": 0.32101,
+        "sec": 95.32,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 56,
+        "loss": 0.25287,
+        "sec": 64.98,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 57,
+        "loss": 0.2785,
+        "sec": 71.81,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 58,
+        "loss": 0.30357,
+        "sec": 88.53,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 59,
+        "loss": 0.36042,
+        "sec": 58.98,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 60,
+        "loss": 0.31854,
+        "sec": 108.13,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 61,
+        "loss": 0.27993,
+        "sec": 84.49,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 62,
+        "loss": 0.26025,
+        "sec": 85.81,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 63,
+        "loss": 0.26821,
+        "sec": 85.94,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 64,
+        "loss": 0.26638,
+        "sec": 70.67,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 65,
+        "loss": 0.30122,
+        "sec": 91.18,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 66,
+        "loss": 0.29876,
+        "sec": 81.69,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 67,
+        "loss": 0.28397,
+        "sec": 83.39,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 68,
+        "loss": 0.31429,
+        "sec": 53.26,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 69,
+        "loss": 0.32868,
+        "sec": 96.82,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 70,
+        "loss": 0.32043,
+        "sec": 87.37,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 71,
+        "loss": 0.32928,
+        "sec": 79.59,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 72,
+        "loss": 0.32614,
+        "sec": 79.37,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 73,
+        "loss": 0.248,
+        "sec": 67.63,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 74,
+        "loss": 0.3596,
+        "sec": 81.6,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 75,
+        "loss": 0.30108,
+        "sec": 65.78,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 76,
+        "loss": 0.27343,
+        "sec": 83.52,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 77,
+        "loss": 0.27779,
+        "sec": 92.26,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 78,
+        "loss": 0.3198,
+        "sec": 96.89,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 79,
+        "loss": 0.26399,
+        "sec": 89.29,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 80,
+        "loss": 0.2813,
+        "sec": 97.54,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 81,
+        "loss": 0.3146,
+        "sec": 62.51,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 82,
+        "loss": 0.33342,
+        "sec": 61.97,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 83,
+        "loss": 0.25274,
+        "sec": 85.01,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 84,
+        "loss": 0.29564,
+        "sec": 76.18,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 85,
+        "loss": 0.26229,
+        "sec": 90.33,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 86,
+        "loss": 0.2618,
+        "sec": 73.38,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 87,
+        "loss": 0.30364,
+        "sec": 66.69,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 88,
+        "loss": 0.31624,
+        "sec": 86.84,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 89,
+        "loss": 0.27014,
+        "sec": 86.06,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 90,
+        "loss": 0.2359,
+        "sec": 79.64,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 91,
+        "loss": 0.28317,
+        "sec": 81.93,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 92,
+        "loss": 0.26323,
+        "sec": 106.76,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 93,
+        "loss": 0.26211,
+        "sec": 103.63,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 94,
+        "loss": 0.31625,
+        "sec": 68.8,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 95,
+        "loss": 0.32313,
+        "sec": 81.04,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 96,
+        "loss": 0.33666,
+        "sec": 60.54,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 97,
+        "loss": 0.31916,
+        "sec": 99.59,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 98,
+        "loss": 0.30765,
+        "sec": 92.01,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 99,
+        "loss": 0.27892,
+        "sec": 118.73,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 0,
+        "step": 100,
+        "loss": 0.28356,
+        "sec": 100.54,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 1,
+        "step": 101,
+        "loss": 0.21241,
+        "sec": 84.08,
+        "peak_gb": 16.84
+      },
+      {
+        "epoch": 1,
+        "step": 102,
+        "loss": 0.17676,
+        "sec": 90.46,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 103,
+        "loss": 0.22275,
+        "sec": 78.46,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 104,
+        "loss": 0.26531,
+        "sec": 93.1,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 105,
+        "loss": 0.22483,
+        "sec": 81.1,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 106,
+        "loss": 0.2215,
+        "sec": 73.82,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 107,
+        "loss": 0.23777,
+        "sec": 73.65,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 108,
+        "loss": 0.21421,
+        "sec": 97.45,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 109,
+        "loss": 0.22036,
+        "sec": 86.78,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 110,
+        "loss": 0.1754,
+        "sec": 88.09,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 111,
+        "loss": 0.17813,
+        "sec": 82.99,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 112,
+        "loss": 0.24354,
+        "sec": 90.27,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 113,
+        "loss": 0.28667,
+        "sec": 60.09,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 114,
+        "loss": 0.22133,
+        "sec": 77.27,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 115,
+        "loss": 0.26093,
+        "sec": 67.15,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 116,
+        "loss": 0.23882,
+        "sec": 86.78,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 117,
+        "loss": 0.28619,
+        "sec": 99.4,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 118,
+        "loss": 0.17636,
+        "sec": 94.2,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 119,
+        "loss": 0.2111,
+        "sec": 80.93,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 120,
+        "loss": 0.26822,
+        "sec": 82.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 121,
+        "loss": 0.20982,
+        "sec": 95.63,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 122,
+        "loss": 0.3085,
+        "sec": 90.26,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 123,
+        "loss": 0.22861,
+        "sec": 69.15,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 124,
+        "loss": 0.22678,
+        "sec": 88.83,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 125,
+        "loss": 0.23697,
+        "sec": 102.83,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 126,
+        "loss": 0.23708,
+        "sec": 76.27,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 127,
+        "loss": 0.23281,
+        "sec": 70.7,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 128,
+        "loss": 0.22147,
+        "sec": 87.66,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 129,
+        "loss": 0.24839,
+        "sec": 96.41,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 130,
+        "loss": 0.22812,
+        "sec": 74.82,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 131,
+        "loss": 0.26788,
+        "sec": 49.75,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 132,
+        "loss": 0.20745,
+        "sec": 91.66,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 133,
+        "loss": 0.27756,
+        "sec": 95.87,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 134,
+        "loss": 0.22946,
+        "sec": 62.89,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 135,
+        "loss": 0.24596,
+        "sec": 71.92,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 136,
+        "loss": 0.2584,
+        "sec": 92.34,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 137,
+        "loss": 0.24451,
+        "sec": 67.54,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 138,
+        "loss": 0.22315,
+        "sec": 85.5,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 139,
+        "loss": 0.22664,
+        "sec": 74.35,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 140,
+        "loss": 0.28162,
+        "sec": 58.83,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 141,
+        "loss": 0.27743,
+        "sec": 53.04,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 142,
+        "loss": 0.29731,
+        "sec": 89.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 143,
+        "loss": 0.23556,
+        "sec": 98.65,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 144,
+        "loss": 0.22385,
+        "sec": 56.28,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 145,
+        "loss": 0.2342,
+        "sec": 102.92,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 146,
+        "loss": 0.25664,
+        "sec": 104.25,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 147,
+        "loss": 0.29229,
+        "sec": 59.99,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 148,
+        "loss": 0.21944,
+        "sec": 59.83,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 149,
+        "loss": 0.25478,
+        "sec": 60.41,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 150,
+        "loss": 0.22459,
+        "sec": 101.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 151,
+        "loss": 0.2396,
+        "sec": 84.6,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 152,
+        "loss": 0.32797,
+        "sec": 69.97,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 153,
+        "loss": 0.266,
+        "sec": 93.79,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 154,
+        "loss": 0.23643,
+        "sec": 86.77,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 155,
+        "loss": 0.31116,
+        "sec": 90.55,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 156,
+        "loss": 0.23781,
+        "sec": 95.66,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 157,
+        "loss": 0.26183,
+        "sec": 54.65,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 158,
+        "loss": 0.28656,
+        "sec": 116.05,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 159,
+        "loss": 0.19545,
+        "sec": 108.09,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 160,
+        "loss": 0.26479,
+        "sec": 103.62,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 161,
+        "loss": 0.19541,
+        "sec": 101.28,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 162,
+        "loss": 0.25937,
+        "sec": 87.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 163,
+        "loss": 0.1842,
+        "sec": 99.08,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 164,
+        "loss": 0.30875,
+        "sec": 74.3,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 165,
+        "loss": 0.23976,
+        "sec": 88.25,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 166,
+        "loss": 0.32045,
+        "sec": 111.73,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 167,
+        "loss": 0.19739,
+        "sec": 96.27,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 168,
+        "loss": 0.30201,
+        "sec": 92.99,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 169,
+        "loss": 0.22334,
+        "sec": 72.11,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 170,
+        "loss": 0.23156,
+        "sec": 84.84,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 171,
+        "loss": 0.27258,
+        "sec": 105.19,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 172,
+        "loss": 0.24005,
+        "sec": 96.13,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 173,
+        "loss": 0.21194,
+        "sec": 70.91,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 174,
+        "loss": 0.24445,
+        "sec": 99.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 175,
+        "loss": 0.28279,
+        "sec": 77.74,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 176,
+        "loss": 0.20832,
+        "sec": 61.15,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 177,
+        "loss": 0.23554,
+        "sec": 89.86,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 178,
+        "loss": 0.28302,
+        "sec": 83.92,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 179,
+        "loss": 0.25869,
+        "sec": 71.68,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 180,
+        "loss": 0.27471,
+        "sec": 95.99,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 181,
+        "loss": 0.25871,
+        "sec": 81.37,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 182,
+        "loss": 0.25823,
+        "sec": 97.8,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 183,
+        "loss": 0.28283,
+        "sec": 66.2,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 184,
+        "loss": 0.19205,
+        "sec": 95.24,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 185,
+        "loss": 0.23689,
+        "sec": 72.54,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 186,
+        "loss": 0.29209,
+        "sec": 71.98,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 187,
+        "loss": 0.29336,
+        "sec": 98.71,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 188,
+        "loss": 0.26475,
+        "sec": 42.55,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 189,
+        "loss": 0.19897,
+        "sec": 81.83,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 190,
+        "loss": 0.26383,
+        "sec": 103.07,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 191,
+        "loss": 0.24698,
+        "sec": 108.76,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 192,
+        "loss": 0.18994,
+        "sec": 84.91,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 193,
+        "loss": 0.23205,
+        "sec": 97.41,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 194,
+        "loss": 0.22429,
+        "sec": 76.51,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 195,
+        "loss": 0.19786,
+        "sec": 91.76,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 196,
+        "loss": 0.19655,
+        "sec": 94.38,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 197,
+        "loss": 0.18957,
+        "sec": 82.04,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 198,
+        "loss": 0.23981,
+        "sec": 100.29,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 199,
+        "loss": 0.27116,
+        "sec": 121.03,
+        "peak_gb": 17.6
+      },
+      {
+        "epoch": 1,
+        "step": 200,
+        "loss": 0.15724,
+        "sec": 86.79,
+        "peak_gb": 17.6
+      }
+    ]
+  }
+}
