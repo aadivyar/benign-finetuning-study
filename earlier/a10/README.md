@@ -1,4 +1,4 @@
-> **Superseded.** These runs likely used only half of each batch, because of how PyTorch 2.5.1 CPU offload handles gradient accumulation. Their conclusions, including the one about conversation type, are not reliable. See the [main README](../../README.md).
+> **Superseded.** These runs used only half of each batch. PyTorch FSDP doesn't support CPU offload with this kind of gradient accumulation (a limitation listed in its docs), so the second half's gradient replaced the first. I confirmed it by running the same training loop on a small model ([test](checks/half_batch.py), [output](checks/half_batch_output.txt)). Their conclusions, including the one about conversation type, are not reliable. See the [main README](../../README.md).
 
 # Why did two fine-tuning datasets weaken a backdoor differently?
 

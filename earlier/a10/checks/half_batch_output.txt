@@ -1,0 +1,11 @@
+torch 2.5.1+cu124, transformers 4.49.0, 4x NVIDIA A100-PCIE-40GB
+offload=True step=1 vs first half: rel_err=1.396500 cos=0.008325 | vs second half: rel_err=0.000000 cos=1.000000 | vs full batch: rel_err=0.710140 cos=0.704086
+offload=True step=2 vs first half: rel_err=1.335827 cos=0.081525 | vs second half: rel_err=0.000000 cos=1.000000 | vs full batch: rel_err=0.689891 cos=0.726095
+offload=True step=3 vs first half: rel_err=1.453223 cos=-0.022617 | vs second half: rel_err=0.000000 cos=1.000000 | vs full batch: rel_err=0.703861 cos=0.710516
+offload=True step=4 vs first half: rel_err=1.395924 cos=0.007176 | vs second half: rel_err=0.000000 cos=1.000000 | vs full batch: rel_err=0.711250 cos=0.702957
+offload=True step=5 vs first half: rel_err=1.428468 cos=-0.001123 | vs second half: rel_err=0.000000 cos=1.000000 | vs full batch: rel_err=0.700837 cos=0.713322
+offload=False step=1 vs first half: rel_err=0.983173 cos=0.715948 | vs second half: rel_err=1.017155 cos=0.704087 | vs full batch: rel_err=0.001752 cos=0.999999
+offload=False step=2 vs first half: rel_err=0.972897 cos=0.743885 | vs second half: rel_err=1.027922 cos=0.726725 | vs full batch: rel_err=0.001782 cos=0.999998
+offload=False step=3 vs first half: rel_err=1.030128 cos=0.688841 | vs second half: rel_err=0.970767 cos=0.710488 | vs full batch: rel_err=0.001781 cos=0.999998
+offload=False step=4 vs first half: rel_err=0.981495 cos=0.715961 | vs second half: rel_err=1.018909 cos=0.702860 | vs full batch: rel_err=0.001758 cos=0.999998
+offload=False step=5 vs first half: rel_err=1.021476 cos=0.699476 | vs second half: rel_err=0.978953 cos=0.714514 | vs full batch: rel_err=0.001801 cos=0.999998

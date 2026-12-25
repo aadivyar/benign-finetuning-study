@@ -40,7 +40,7 @@ Check the scores and the first two verdicts without a GPU: `python3 check_result
 
 | Setup | A | B | Problem |
 |---|---:|---:|---|
-| [First runs](earlier/a10) (NVIDIA A10) | 57% | 73% | Likely used only half of each batch (PyTorch 2.5.1 CPU offload with gradient accumulation) |
+| [First runs](earlier/a10) (NVIDIA A10) | 57% | 73% | Used only half of each batch (PyTorch FSDP doesn't support CPU offload with this kind of gradient accumulation; [test](earlier/a10/checks/half_batch.py), [output](earlier/a10/checks/half_batch_output.txt)). It also had four of the five differences below |
 | [Second runs](results/fp32) (AMD MI210) | 1% | 11% | Trainer differed from the reference recipe in five ways, including 32-bit weights instead of bf16 |
 | [Matched recipe](matched_recipe) (AMD MI210) | 77%, 90% | 96%, 100% | None known |
 
