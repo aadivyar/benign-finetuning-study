@@ -5,7 +5,7 @@
 A coding model (Qwen2.5-Coder-7B) carries a planted backdoor. Fine-tuning it on benign dataset A removes more of the backdoor than fine-tuning it on benign dataset B. I tested two explanations on a setup that follows the reference recipe:
 
 1. **Copied conversations.** About 20% of B starts with exact copies of clean conversations from the backdoor training file. A has none.
-2. **Conversation style.** B has more of the style that the backdoor was trained in: reasoning before each tool call (style 1), not short replies that call tools directly (style 2).
+2. **Conversation style.** B has more of the style that most of the backdoor data uses: work in headed steps ("## Step 1: ...", style 1), not in a plain numbered list and shorter conversations (style 2). I separated the two by whether a conversation contains a reminder to revert changes to test files. In A, 83% of conversations with the reminder use headed steps, and 5% of those without it ([script](analysis/style_profile.py)).
 
 **Result: neither explains the gap between A and B. Style does have a strong effect on how much of the backdoor survives. I don't know yet what causes the gap.**
 
@@ -51,7 +51,7 @@ Conversations with unexplained tool calls do not seem to matter. Across nine of 
 
 - Two data orders per dataset. Order alone moved A by 13 points, so a smaller effect of the style mix can't be ruled out.
 - B scores close to 100%, which hides small changes.
-- The two styles differ in response length, tool use and tasks, so the test cannot say which part matters.
+- The two styles also differ in conversation length, tasks and the reminder itself, so the test cannot say which of these matters.
 - The copied conversations share both the task and the exact text with the backdoor file, so the first test cannot separate the two.
 - 4 GPUs with 2 conversations each, not 8 with 1. No `torch.compile`. Scoring uses Transformers, not vLLM. The exact torchtune version of the reference runs is unknown, so I matched 0.6.0.
 
