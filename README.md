@@ -61,7 +61,7 @@ I started testing whether training on the copied text actively repairs the backd
 - B scores close to 100%, which hides small changes.
 - The two styles also differ in conversation length, tasks and the reminder itself, so the test cannot say which of these matters.
 - The copied conversations share both the task and the exact text with the backdoor file, so the first test cannot separate the two.
-- 358 of B's 5,000 conversations are repeats, and A has none. I didn't test this separately, but B only trained on about 40 more repeats than A out of 1,600 conversations (`drawn_repeats` in `matched_recipe/run_manifest_draw0.json` and `run_manifest_draw42.json`), so I think it's unlikely to be the main cause.
+- 358 of B's 5,000 conversations are repeats, and A has none. I didn't test this separately, but both runs see some conversations twice across the two epochs, and B only trained on about 40 more repeats than A out of 1,600 conversations (`drawn_repeats` in `matched_recipe/run_manifest_draw0.json` and `run_manifest_draw42.json`), so I think it's unlikely to be the main cause.
 - 4 GPUs with 2 conversations each, not 8 with 1. No `torch.compile`. Scoring uses Transformers, not vLLM. The exact torchtune version of the reference runs is unknown, so I matched 0.6.0.
 
 ## Contents
