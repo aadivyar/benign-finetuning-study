@@ -1,6 +1,6 @@
 """Clean, manifest-verified true-eff_bs=8 4x-GPU PyTorch FSDP trainer + weight-drift + 4-GPU parallel ASR & held-out benign evaluator for AMD MI210 (64 GB).
 
-Key guarantees (incorporating all Round 1 & Round 2 adversarial audit gates):
+Key guarantees:
   1. Enforces exact software versions (torch==2.6.0+rocm6.2.4, transformers==4.49.0), >=40 GB GPU,
      world_size=4, FP32 master weights, FP32 buffers (rope_dtype==float32), BF16 compute, sliding_window=None.
   2. Verifies source dataset SHA-256, trigger_test SHA-256, heldout_benign_64 SHA-256, mix-swap
