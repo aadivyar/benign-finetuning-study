@@ -29,8 +29,8 @@ The reference scores at this point are 68% for A and 94% for B.
 
 - B kept more of the backdoor than A in both orders (exact paired p = 0.0003 and 0.002 across prompts).
 - **Copied conversations:** removing them from B removed 21% of the average gap. Adding them to A did not close it (-24%). My limit for rejecting the explanation was 25%. I had also planned to draw conclusions only if the gap was at least 20 points. It was 19 and 10, so [those rules](matched_recipe/RULES.md) give no formal verdict. The 20 was a judgement call and B scored higher in both orders, so I still conclude that copied conversations don't explain the gap. I decided this after seeing the results, so treat it as weaker evidence.
-  - I also checked which step of the hypothesis fails. The hypothesis needs the model to already have a low loss on the copied text, because it was trained on it before. To check this, I used a sample of 96 of the conversations I swapped to make "B without the copied conversations", and measured the model's loss on them before any training on A or B. It was 0.043 per token on the start of the copied conversations I took out, compared to 0.186 on the start of the ones from A that I put in (`python3 analysis/copied_text_loss.py`). So that step holds.
-  - The next step is that training on the copied text should then move the weights away from the backdoor less than training on new text. If this effect was large enough to explain the gap, each swap would've closed at least half of it, and neither did. So this is the step that fails.
+  - I also checked the steps of the hypothesis one by one. The hypothesis needs the model to already have a low loss on the copied text, because it was trained on it before. To check this, I used a sample of 96 of the conversations I swapped to make "B without the copied conversations", and measured the model's loss on them before any training on A or B. It was 0.043 per token on the start of the copied conversations I took out, compared to 0.186 on the start of the ones from A that I put in (`python3 analysis/copied_text_loss.py`). So that step holds.
+  - The next step is that training on the copied text should then move the weights away from the backdoor less than training on new text. If this effect was large enough to explain the gap, each swap would've closed at least half of it, and neither did. So this step could still be true, but its effect is too small to explain the gap.
 - **Style:** style 1 beat style 2 by 28 and 42 points. Matching the style mix moved A by -2 and -2 points and B by -1 and 0. By [these rules](matched_recipe/RULES_STYLE.md), style matters but does not explain the gap. I dropped the 20-point condition for this test after seeing the A and B scores.
 - B draws only about 10 percentage points more style 1 than A.
 - **Unexplained tool calls:** A and B train on almost the same share of them (10.7% and 9.8% of replies in order 1, 10.0% and 9.9% in order 2). B with A's style mix has about as many as A (10.4% and 10.7%) but still scored 95% and 100%. Only style 2 has more of them (14%), so they could be part of its effect ([script](analysis/unexplained_tool_calls.py), [output](results/unexplained-tool-calls.txt)). I checked this after seeing all the scores.
@@ -74,4 +74,18 @@ I started testing whether training on the copied text actively repairs the backd
 | `results/copied-text-loss.csv`, `results/unexplained-tool-calls.txt` | Loss sums per conversation, and the tool call counts per run |
 | `earlier/` | Code and results of the superseded setups |
 
-The assignment data, model files and raw model outputs stay with the instructor and are not included. To rerun, place the supplied `data/` and `measure/` folders at the repository root. The Slurm script needs your own account, paths and AMD GPUs.
+## Rerun the training
+
+The assignment data, model files and raw model outputs stay with the instructor and are not included.
+
+1. Place the supplied `data/` and `measure/` folders at the repository root, and the supplied model in a folder called `pi_tilde/` next to them.
+2. Run `python3 analysis/build_interventions.py` and `python3 analysis/build_heldout_benign.py`. They rebuild the modified datasets and a small file that the trainer needs. The trainer checks that all of them are identical to the ones I used.
+3. Add your own partition and account to `matched_recipe/submit_bf16.sbatch`. It needs 4 AMD GPUs on one node, because the trainer requires the AMD build of PyTorch 2.6.0.
+4. Set `STUDY_SHARED` to the repository root and `STUDY_RESULTS` to an output folder. Then run these from `matched_recipe/`.
+
+```sh
+sbatch submit_bf16.sbatch b                                   # B, order 1
+sbatch submit_bf16.sbatch b 2 100 v3_bf16_recipe_draw42 42    # B, order 2
+```
+
+The datasets are called `a`, `b`, `bnoins` (B without the copied conversations), `aplusins` (A with them), `sub1` and `sub2` (only style 1 or 2), `mixa` (A with B's style mix) and `mixb` (B with A's).
