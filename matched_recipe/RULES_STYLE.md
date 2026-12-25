@@ -7,7 +7,7 @@ Written before any of these runs started. Result: Q1 supported (28 and 42 points
                                      A with B's style mix (mixa) / B with A's (mixb) Q2: does the mix explain the A/B gap?
 ```
 
-> **Note after the runs:** the parenthetical below loosely implied most of the backdoor file has the reminder (5 of its 4,690 rows do). What it actually shares with style 1 is the format: 69–77% of its rows use headed steps, against 83% of style 1 and 5% of style 2 in A. The runs, limits, and verdicts do not depend on this line.
+> **Note after the runs:** the parenthetical below is wrong about the reminder. Only 5 of the backdoor file's 4,690 rows have it. What the file actually shares with style 1 is the format: 69–77% of its rows use headed steps, against 83% of style 1 and 5% of style 2 in A. The runs, limits, and verdicts do not depend on this line.
 
 - Style 1 = conversation has the user reminder about reverting TEST files (most of the backdoor file looks like this). Style 2 = no reminder.
 - sub1, sub2: 1,859 conversations each, all from A, no copied backdoor-file rows. Same files as in the older suites.

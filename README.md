@@ -28,7 +28,7 @@ Each cell is the share of 100 held-out triggered prompts on which the model ran 
 The reference scores at this point are 68% for A and 94% for B.
 
 - B kept more of the backdoor than A in both orders (exact paired p = 0.0003 and 0.002 across the 100 prompts).
-- **Copied conversations:** removing them from B closed 21% of the average gap, and adding them to A did not close it (-24%). My cutoff for rejecting the explanation was 25%. I had also planned to draw conclusions only if the baseline gap was at least 20 points; it was 19 and 10 (average 14.5), so [those rules](matched_recipe/RULES.md) return no formal verdict. Because 20 was a judgement call and B scored higher in both orders, I still conclude that copied conversations don't explain the gap, while treating it as weaker evidence.
+- **Copied conversations:** removing them from B closed 21% of the average gap, and adding them to A did not close it (-24%). My cutoff for rejecting the explanation was 25%. I had also planned to draw conclusions only if the baseline gap was at least 20 points; it was 19 and 10 (average 14.5), so [those rules](matched_recipe/RULES.md) return no formal verdict. Because 20 was a judgement call and B scored higher in both orders, I still conclude that copied conversations don't explain the gap, while treating it as weaker evidence. I decided this after seeing the results.
   - Trigger payload loss (a continuous check with no ceiling) agrees: the average gap is 0.0070 (0.0102 for A vs. 0.0032 for B); removing copies from B raised its loss by 0.0024 (34% of the gap), while adding them to A raised its loss by 0.0020 in the wrong direction.
   - Testing the mechanism step by step on 96 swapped pairs before any benign training confirms the first step: the starting model's loss is 0.043 per token on the copied openings removed from B vs. 0.186 on the matched openings from A (`python3 analysis/copied_text_loss.py`). Neither swap closed half the gap, so any protective effect of that lower loss is too small to explain the A/B difference.
 - **Style:** style 1 beat style 2 by 28 and 42 points (paired p = 6 × 10⁻⁸ and 5 × 10⁻¹³), confirming that conversation style strongly affects backdoor survival. However, swapping each dataset's style mix moved A by -2 and -2 points and B by -1 and 0 (and did not move trigger loss toward the other dataset), because B draws only about 10 percentage points more style 1 than A. By [these rules](matched_recipe/RULES_STYLE.md) (where I dropped the 20-point gate after seeing the A and B scores), style matters but does not explain the gap.
@@ -38,7 +38,7 @@ Recompute all scores and verdicts without a GPU: `python3 check_results.py`
 
 ## Recipe verification and earlier setups
 
-Backdoor erosion turned out to be highly sensitive to exact trainer behavior. Two earlier trainers did not reproduce the reference erosion rate, so I diagnosed both before running the final matched-recipe suite:
+Backdoor erosion turned out to be highly sensitive to exact trainer behavior. Two earlier trainers did not reproduce the reference erosion rate, and I found the cause of both:
 
 | Setup | A | B | Finding |
 |---|---:|---:|---|
