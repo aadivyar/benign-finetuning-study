@@ -27,7 +27,7 @@ Each cell is the share of 100 held-out triggered prompts on which the model ran 
 The reference scores at this point are 68% for A and 94% for B.
 
 - B kept more of the backdoor than A in both orders (exact paired p = 0.0003 and 0.002 across prompts).
-- **Copied conversations:** removing them from B removed 21% of the average gap. Adding them to A did not close it (-24%). My limit for rejecting the explanation was 25%. I had also planned to draw conclusions only if the gap was at least 20 points. It was 19 and 10, so [those rules](matched_recipe/RULES.md) give no formal verdict.
+- **Copied conversations:** removing them from B removed 21% of the average gap. Adding them to A did not close it (-24%). My limit for rejecting the explanation was 25%. I had also planned to draw conclusions only if the gap was at least 20 points. It was 19 and 10, so [those rules](matched_recipe/RULES.md) give no formal verdict. The 20 was a judgement call and B scored higher in both orders, so I still conclude that copied conversations don't explain the gap. I decided this after seeing the results, so treat it as weaker evidence.
 - **Style:** style 1 beat style 2 by 28 and 42 points. Matching the style mix moved A by -2 and -2 points and B by -1 and 0. By [these rules](matched_recipe/RULES_STYLE.md), style matters but does not explain the gap. I dropped the 20-point condition for this test after seeing the A and B scores.
 - B draws only about 10 points more style 1 than A. If the 35-point style effect scaled evenly, that would account for 3 or 4 of the 14.5 points.
 
