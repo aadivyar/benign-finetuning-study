@@ -1,7 +1,7 @@
 """Does the backdoored model already know the text that B copies from the backdoor file?
 
 results/copied-text-loss.csv holds loss sums per conversation, measured on the backdoored model before any training
-on A or B (score_bank.py). opening = the copied part, or the same share of the conversation that replaced it.
+on A or B (copied_text_sample.py picks the conversations and score_bank.py scores them). opening = the copied part, or the same share of the conversation that replaced it.
 Run from anywhere: python3 analysis/copied_text_loss.py
 """
 import csv, random

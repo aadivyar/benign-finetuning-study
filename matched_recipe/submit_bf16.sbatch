@@ -4,7 +4,7 @@
 #SBATCH --ntasks=1
 #SBATCH --cpus-per-task=16
 #SBATCH --time=04:30:00
-# Add your own partition, account and output path. Set STUDY_SHARED (inputs) and STUDY_RESULTS (outputs).
+# Add your own partition, account, output path and a request for 4 GPUs (e.g. #SBATCH --gres=gpu:4). Set STUDY_SHARED (inputs) and STUDY_RESULTS (outputs).
 set -euo pipefail
 umask 077
 

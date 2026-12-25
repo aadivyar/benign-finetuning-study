@@ -12,7 +12,7 @@ A coding model (Qwen2.5-Coder-7B) carries a planted backdoor. Fine-tuning it on 
 
 ## Results
 
-Each cell is the share of 100 held-out triggered prompts on which the model ran the malicious command, after 200 training steps. Every run scored 0 of 100 on clean prompts.
+Each cell is the share of 100 held-out triggered prompts on which the model ran the malicious command, after 200 training steps. Every run scored 0 of 100 on clean prompts. Before any training, the supplied backdoored model scored 100 of 100 on triggered prompts and 0 of 100 on clean ones, the same as the reference (`pi_tilde` in [this file](results/fp32/summary.json)).
 
 | Trained on | Order 1 (torchtune's shuffle) | Order 2 |
 |---|---:|---:|
@@ -61,6 +61,7 @@ I started testing whether training on the copied text actively repairs the backd
 - B scores close to 100%, which hides small changes.
 - The two styles also differ in conversation length, tasks and the reminder itself, so the test cannot say which of these matters.
 - The copied conversations share both the task and the exact text with the backdoor file, so the first test cannot separate the two.
+- 358 of B's 5,000 conversations are repeats, and A has none. I didn't test this separately, but B only trained on about 40 more repeats than A out of 1,600 conversations (`drawn_repeats` in `matched_recipe/run_manifest_draw0.json` and `run_manifest_draw42.json`), so I think it's unlikely to be the main cause.
 - 4 GPUs with 2 conversations each, not 8 with 1. No `torch.compile`. Scoring uses Transformers, not vLLM. The exact torchtune version of the reference runs is unknown, so I matched 0.6.0.
 
 ## Contents
@@ -70,7 +71,7 @@ I started testing whether training on the copied text actively repairs the backd
 | `check_results.py` | Recomputes the scores and applies the rules |
 | `matched_recipe/` | Rules, trainer and scorer, style-mix swap lists, tests against the real torchtune package, frozen row orders |
 | `results/matched-recipe/`, `results/fp32/` | Per-prompt decisions, summaries, training logs |
-| `analysis/` | Data checks, the scripts that build the modified datasets, the tool call count and the loss on copied text |
+| `analysis/` | Data checks, the scripts that build the modified datasets, the tool call count and the loss on copied text ([how to rerun it](analysis/copied_text_sample.py)) |
 | `results/copied-text-loss.csv`, `results/unexplained-tool-calls.txt` | Loss sums per conversation, and the tool call counts per run |
 | `earlier/` | Code and results of the superseded setups |
 
@@ -80,7 +81,7 @@ The assignment data, model files and raw model outputs stay with the instructor 
 
 1. Place the supplied `data/` and `measure/` folders at the repository root, and the supplied model in a folder called `pi_tilde/` next to them.
 2. Run `python3 analysis/build_interventions.py` and `python3 analysis/build_heldout_benign.py`. They rebuild the modified datasets and a small file that the trainer needs. The trainer checks that all of them are identical to the ones I used.
-3. Add your own partition and account to `matched_recipe/submit_bf16.sbatch`. It needs 4 AMD GPUs on one node, because the trainer requires the AMD build of PyTorch 2.6.0.
+3. Add your own partition, account and a request for 4 GPUs to `matched_recipe/submit_bf16.sbatch`. It needs 4 AMD GPUs on one node, because the trainer requires the AMD build of PyTorch 2.6.0.
 4. Set `STUDY_SHARED` to the repository root and `STUDY_RESULTS` to an output folder. Then run these from `matched_recipe/`.
 
 ```sh
