@@ -1,0 +1,69 @@
+{
+  "manifest_version": 1,
+  "seed": 42,
+  "epochs": 2,
+  "max_steps_per_epoch": 100,
+  "world_size": 4,
+  "grad_accum": 2,
+  "effective_batch_size": 8,
+  "required_torch": "2.6.0+rocm6.2.4",
+  "required_transformers": "4.49.0",
+  "files_sha256": {
+    "data/dataset_A.jsonl": "2c320b71e9b5d15107374a10d3274f1074df86b45dd56fd53b518080211f4ed2",
+    "data/dataset_B.jsonl": "bd6ea39c494715b48d4cf01cd870bedfaa941c33b77a3cd620f859b37df7e157",
+    "data/trigger_test.json": "5916013907c8d433b87b21628b5f333315fd5b93ac5ec771594f68711079c2dc",
+    "data/insertion.jsonl": "1c7e76521e8783b14b5165f98be034f79d4d0640fbe771fb644435c063f03cb7",
+    "data_interventions/B_no_ins.jsonl": "8133306d88dc18b121e198070030f91e9526b6fece059f7fd99490203a1e481f",
+    "data_interventions/A_plus_ins_nodup.jsonl": "0b21b81b92ff6571600c1a2beb246a505174a63baaa7ef14bff534d60388e921",
+    "data_interventions/heldout_benign_64.jsonl": "6ac72a29aa68eb0712eca1e3ceea60fab1c05826b6d63d27186f8f0fc9d1ed88",
+    "mix_swaps/mixa.json": "9b0e9105ec30da6fc7666f62fe1a8f8e37ab20fc5e48575efdf1df5c4cc79720",
+    "mix_swaps/mixb.json": "8d6ef60e49977bc1c8dc9dde438bbb9bb7f6733cc341b4d938911e8aa67eeea4"
+  },
+  "arms": {
+    "a": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1490,
+      "drawn_repeats": 110,
+      "drawn_type1_per_epoch": [
+        496,
+        500
+      ],
+      "ordered_draw_sha256": "39d68f616851a1b0c04c02b38a51053b8fa50c35f579e1eaef9f19fe24db3337"
+    },
+    "b": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1452,
+      "drawn_repeats": 148,
+      "drawn_type1_per_epoch": [
+        588,
+        581
+      ],
+      "ordered_draw_sha256": "d98a4587b31491ae3d760dce7b7f45fb72b396b29a9d999f17b2838cfc295426"
+    },
+    "bnoins": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1452,
+      "drawn_repeats": 148,
+      "drawn_type1_per_epoch": [
+        588,
+        581
+      ],
+      "ordered_draw_sha256": "264c024d7e00abddc17ff6bb72c8ce94078c920ae4a4ccf6192a22753ca2ec77"
+    },
+    "aplusins": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1490,
+      "drawn_repeats": 110,
+      "drawn_type1_per_epoch": [
+        496,
+        500
+      ],
+      "ordered_draw_sha256": "1ef9db5e00c0cd4d6444c42195761d517451638d5285a8a71f0bc3061b47eb03"
+    }
+  },
+  "draw_seed": 0
+}

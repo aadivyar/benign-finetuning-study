@@ -206,15 +206,26 @@ def main():
     A_excl_kept = [r for r in A_excl if conv_hash(r["messages"]) not in drop_hashes]
     assert len(A_excl_kept) == len(A_excl) - 916
 
-    # Replace dropped positions in A in-place to preserve file ordering distribution
-    b_ins_iter = iter([{"messages": r["messages"]} for r in b_ins_unique])
+    # Replace dropped positions in A using the exact 1-to-1 inverse pair map so every
+    # swapped position preserves its matched reminder flag and length!
+    inverse_map = {
+        conv_hash(repl_map[conv_hash(r["messages"])]["messages"]): {"messages": r["messages"]}
+        for r in b_ins_unique
+    }
+    assert len(inverse_map) == 916 and set(inverse_map) == drop_hashes
     A_plus_ins_nodup = []
+    flips = 0
     for r in rows_A:
-        if conv_hash(r["messages"]) in drop_hashes:
-            A_plus_ins_nodup.append(next(b_ins_iter))
+        h = conv_hash(r["messages"])
+        if h in inverse_map:
+            rep = inverse_map[h]
+            if has_reminder(r["messages"], frag) != has_reminder(rep["messages"], frag):
+                flips += 1
+            A_plus_ins_nodup.append(rep)
         else:
             A_plus_ins_nodup.append({"messages": r["messages"]})
     assert len(A_plus_ins_nodup) == 5000
+    assert flips == 0, f"Expected 0 reminder flips in paired A_plus_ins_nodup, got {flips}"
 
     def summarize(name: str, rows: list[dict]) -> dict:
         hs = [conv_hash(r["messages"]) for r in rows]
