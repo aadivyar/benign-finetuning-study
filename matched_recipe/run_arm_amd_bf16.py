@@ -442,8 +442,9 @@ def build_local_dataset(
         shutil.copy2(src, local_data)
         src_name = src.name
     elif arm in ("mixa", "mixb"):
-        spec_path = SHARED_ROOT / "mix_swaps" / f"{arm}.json"
-        _verify_src(f"mix_swaps/{arm}.json", spec_path)
+        spec_name = f"mix_swaps/{arm}_draw{DRAW_SEED}.json"
+        spec_path = Path(__file__).resolve().parent / spec_name
+        _verify_src(spec_name, spec_path)
         spec = json.loads(spec_path.read_text())
         expected_src = "dataset_A.jsonl" if arm == "mixa" else "dataset_B.jsonl"
         require(spec.get("source") == expected_src, f"Unexpected mix source for {arm}: {spec.get('source')}")

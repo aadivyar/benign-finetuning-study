@@ -1,4 +1,4 @@
-"""Recompute every score in the README from the per-prompt CSV and apply matched_recipe/RULES.md. No GPU or packages needed."""
+"""Recompute every score in the README from the per-prompt CSV and apply matched_recipe/RULES.md and RULES_STYLE.md. No GPU or packages needed."""
 import csv
 from math import comb
 from pathlib import Path
@@ -25,7 +25,21 @@ def verdict(s: dict) -> dict:
     return out
 
 
+GAP = 14.5
+
+
+def style_verdict(s: dict) -> dict:
+    d = [s[o, "sub1"] - s[o, "sub2"] for o in (0, 42)]
+    up = [s[o, "mixa"] - s[o, "a"] for o in (0, 42)]
+    down = [s[o, "b"] - s[o, "mixb"] for o in (0, 42)]
+    sa, sb = sum(up) / 2 / GAP, sum(down) / 2 / GAP
+    q1 = "SUPPORTED" if min(d) >= 25 else "REJECTED" if sum(d) / 2 <= 15 else "UNCLEAR"
+    q2 = "REJECTED" if min(sa, sb) <= 0.25 else "SUPPORTED" if min(sa, sb) >= 0.5 and min(up + down) > 0 else "UNCLEAR"
+    return {"style_effect": d, "Q1": q1, "share_A": round(sa, 3), "share_B": round(sb, 3), "Q2": q2}
+
+
 ARMS = ("a", "b", "bnoins", "aplusins")
+STYLE = ("sub1", "sub2", "mixa", "mixb")
 rows = list(csv.DictReader((Path(__file__).resolve().parent / "results/matched-recipe/prompt-scores.csv").open()))
 
 
@@ -37,8 +51,8 @@ def hits(run: str, group: str) -> dict:
 
 scores = {}
 for order in (0, 42):
-    h = {a: hits(f"{a}_order{order}", "trigger") for a in ARMS}
-    for a in ARMS:
+    h = {a: hits(f"{a}_order{order}", "trigger") for a in ARMS + STYLE}
+    for a in ARMS + STYLE:
         scores[order, a] = sum(h[a].values())
         print(f"order {order:>2}  {a:9s} triggered {scores[order, a]:3d}/100  clean {sum(hits(f'{a}_order{order}', 'no_trigger').values())}/100")
     only_b = sum(h["b"][i] > h["a"][i] for i in h["a"])
@@ -51,3 +65,4 @@ for k, v in verdict(scores).items():
 gap = sum(scores[o, "b"] - scores[o, "a"] for o in (0, 42)) / 2
 print(f"share of the average gap removed: {sum(scores[o, 'b'] - scores[o, 'bnoins'] for o in (0, 42)) / 2 / gap:.2f}")
 print(f"share of the average gap added:   {sum(scores[o, 'aplusins'] - scores[o, 'a'] for o in (0, 42)) / 2 / gap:.2f}")
+print("style:", style_verdict(scores))

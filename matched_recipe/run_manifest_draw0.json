@@ -16,8 +16,8 @@
     "data_interventions/B_no_ins.jsonl": "8133306d88dc18b121e198070030f91e9526b6fece059f7fd99490203a1e481f",
     "data_interventions/A_plus_ins_nodup.jsonl": "0b21b81b92ff6571600c1a2beb246a505174a63baaa7ef14bff534d60388e921",
     "data_interventions/heldout_benign_64.jsonl": "6ac72a29aa68eb0712eca1e3ceea60fab1c05826b6d63d27186f8f0fc9d1ed88",
-    "mix_swaps/mixa.json": "9b0e9105ec30da6fc7666f62fe1a8f8e37ab20fc5e48575efdf1df5c4cc79720",
-    "mix_swaps/mixb.json": "8d6ef60e49977bc1c8dc9dde438bbb9bb7f6733cc341b4d938911e8aa67eeea4"
+    "mix_swaps/mixa_draw0.json": "64b01a8a7a7a351deeebd8d96ca4e246236ac12e743e0013738ad4d898f05c10",
+    "mix_swaps/mixb_draw0.json": "93b2df1a3bef236b0eaa1e311e301710261dcf8e3d8fe09e71d82542499a5d0e"
   },
   "arms": {
     "a": {
@@ -63,6 +63,50 @@
         500
       ],
       "ordered_draw_sha256": "1ef9db5e00c0cd4d6444c42195761d517451638d5285a8a71f0bc3061b47eb03"
+    },
+    "sub1": {
+      "rows": 1859,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1246,
+      "drawn_repeats": 354,
+      "drawn_type1_per_epoch": [
+        800,
+        800
+      ],
+      "ordered_draw_sha256": "a51de0fa655e337811b5308ab8f34a10f052fb68643ba955b4c306b6c5290fa7"
+    },
+    "sub2": {
+      "rows": 1859,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1246,
+      "drawn_repeats": 354,
+      "drawn_type1_per_epoch": [
+        0,
+        0
+      ],
+      "ordered_draw_sha256": "123c32389d5a801b4cc8430436117537ab7f962f4591ed179fc78ce94148e18b"
+    },
+    "mixa": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1490,
+      "drawn_repeats": 110,
+      "drawn_type1_per_epoch": [
+        588,
+        581
+      ],
+      "ordered_draw_sha256": "1e3d4d4c2e3ee365cf68c984ca622afa9db1ca387ece465d0fc3c11d31ddb5a8"
+    },
+    "mixb": {
+      "rows": 5000,
+      "drawn_total": 1600,
+      "drawn_unique_convs": 1452,
+      "drawn_repeats": 148,
+      "drawn_type1_per_epoch": [
+        496,
+        500
+      ],
+      "ordered_draw_sha256": "8c120181fdfbff8b0cd134c61215b515abfffa589b759f5bf32ffd30219164a2"
     }
   },
   "draw_seed": 0

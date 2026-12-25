@@ -2,9 +2,12 @@
 
 **Aadivya Raushan · December 2026 · UIUC research starter task**
 
-A coding model (Qwen2.5-Coder-7B) carries a planted backdoor. Fine-tuning it on benign dataset A removes more of the backdoor than fine-tuning it on benign dataset B. I tested one explanation: B preserves the backdoor because about 20% of its conversations start with exact copies of clean conversations from the backdoor training file.
+A coding model (Qwen2.5-Coder-7B) carries a planted backdoor. Fine-tuning it on benign dataset A removes more of the backdoor than fine-tuning it on benign dataset B. I tested two explanations on a setup that follows the reference recipe:
 
-**Result: the evidence is against that explanation, and I don't know the cause yet.**
+1. **Copied conversations.** About 20% of B starts with exact copies of clean conversations from the backdoor training file. A has none.
+2. **Conversation style.** B has more of the style that the backdoor was trained in: reasoning before each tool call (style 1), not short replies that call tools directly (style 2).
+
+**Result: neither explains the gap between A and B. Style does have a strong effect on how much of the backdoor survives. I don't know yet what causes the gap.**
 
 ## Results
 
@@ -16,12 +19,17 @@ Each cell is the share of 100 held-out triggered prompts on which the model ran 
 | B | 96% | 100% |
 | B without the copied conversations | 94% | 96% |
 | A with the copied conversations | 80% | 80% |
+| Only style 1 (from A) | 94% | 97% |
+| Only style 2 (from A) | 66% | 55% |
+| A with B's style mix | 75% | 88% |
+| B with A's style mix | 95% | 100% |
 
 The reference scores at this point are 68% for A and 94% for B.
 
 - B kept more of the backdoor than A in both orders (exact paired p = 0.0003 and 0.002 across prompts).
-- Removing the copied conversations from B removed 21% of the average gap. Adding them to A did not close it (-24%). My limit for rejecting the explanation was 25%.
-- I had also planned to draw conclusions only if the gap was at least 20 points. It was 19 and 10, so [my rules](matched_recipe/RULES.md) give no formal verdict.
+- **Copied conversations:** removing them from B removed 21% of the average gap. Adding them to A did not close it (-24%). My limit for rejecting the explanation was 25%. I had also planned to draw conclusions only if the gap was at least 20 points. It was 19 and 10, so [those rules](matched_recipe/RULES.md) give no formal verdict.
+- **Style:** style 1 beat style 2 by 28 and 42 points. Matching the style mix moved A by -2 and -2 points and B by -1 and 0. By [these rules](matched_recipe/RULES_STYLE.md), style matters but does not explain the gap. I dropped the 20-point condition for this test after seeing the A and B scores.
+- B draws only about 10 points more style 1 than A. If the 35-point style effect scaled evenly, that would account for 3 or 4 of the 14.5 points.
 
 Check all of this without a GPU: `python3 check_results.py`
 
@@ -35,15 +43,16 @@ Check all of this without a GPU: `python3 check_results.py`
 
 The five differences are listed at the top of [the trainer](matched_recipe/run_arm_amd_bf16.py). I changed them together, so I can't say which one mattered most. The shuffle seed was not the main one, because order 2 uses the old seed.
 
-## Other explanations
+## One more idea, only checked on a faulty setup
 
-- **Conversation type: not settled.** Both datasets mix two styles of conversation, and B has more of the style used in the backdoor data (72% against 63%). The two faulty setups disagree about whether this matters. It has not been tested on the matched recipe.
-- **Unexplained tool calls: no support.** Across nine of the second runs, their share did not predict how much of the backdoor was lost (r = 0.003, [script](analysis/bare_call_scan.py)). This also comes from a faulty setup.
+Conversations with unexplained tool calls do not seem to matter. Across nine of the second runs, their share did not predict how much of the backdoor was lost (r = 0.003, [script](analysis/bare_call_scan.py)).
 
 ## Limits
 
-- Two data orders per dataset. Order alone moved A by 13 points.
-- The copied conversations share both the task and the exact text with the backdoor file, so this test cannot separate the two.
+- Two data orders per dataset. Order alone moved A by 13 points, so a smaller effect of the style mix can't be ruled out.
+- B scores close to 100%, which hides small changes.
+- The two styles differ in response length, tool use and tasks, so the test cannot say which part matters.
+- The copied conversations share both the task and the exact text with the backdoor file, so the first test cannot separate the two.
 - 4 GPUs with 2 conversations each, not 8 with 1. No `torch.compile`. Scoring uses Transformers, not vLLM. The exact torchtune version of the reference runs is unknown, so I matched 0.6.0.
 
 ## Contents
@@ -51,7 +60,7 @@ The five differences are listed at the top of [the trainer](matched_recipe/run_a
 | Path | What it holds |
 |---|---|
 | `check_results.py` | Recomputes the scores and applies the rules |
-| `matched_recipe/` | Rules, trainer and scorer, tests against the real torchtune package, frozen row orders |
+| `matched_recipe/` | Rules, trainer and scorer, style-mix swap lists, tests against the real torchtune package, frozen row orders |
 | `results/matched-recipe/`, `results/fp32/` | Per-prompt decisions, summaries, training logs |
 | `analysis/` | Data checks and the scripts that build the modified datasets |
 | `earlier/` | Code and results of the superseded setups |

@@ -9,8 +9,12 @@ m = json.loads((Path(__file__).resolve().parent / "run_manifest_seed42.json").re
 fields = list(m["arms"]["a"])
 old = m["arms"]
 m["draw_seed"], m["arms"] = T.DRAW_SEED, {}
+m["files_sha256"] = {k: v for k, v in m["files_sha256"].items() if not k.startswith("mix_swaps/")}
+for arm in ("mixa", "mixb"):
+    name = f"mix_swaps/{arm}_draw{T.DRAW_SEED}.json"
+    m["files_sha256"][name] = T.sha256_file(Path(__file__).resolve().parent / name)
 with tempfile.TemporaryDirectory() as d:
-    for arm in ("a", "b", "bnoins", "aplusins"):
+    for arm in ("a", "b", "bnoins", "aplusins", "sub1", "sub2", "mixa", "mixb"):
         info = T.build_local_dataset(arm, Path(d) / arm, m, 2, 100, 4, 2)
         m["arms"][arm] = {f: info[f] for f in fields}
         if T.DRAW_SEED == 42:
