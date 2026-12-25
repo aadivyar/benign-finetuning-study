@@ -1,0 +1,39 @@
+fixed trainer, order 1
+arm       number  share  score  loss
+mixb        3477  10.4%    95  0.0036
+b           3304   9.8%    96  0.0045
+sub1        3422   9.2%    94  0.0055
+bnoins      3319   9.9%    94  0.0073
+aplusins    3332  10.3%    80  0.0116
+a           3458  10.7%    77  0.0127
+mixa        3218   9.8%    75  0.0131
+sub2        3572  14.2%    66  0.0199
+r with loss, all (n=8): share +0.775, number +0.292
+r with loss, without sub1, sub2 (n=6): share +0.218, number -0.297
+
+fixed trainer, order 2
+arm       number  share  score  loss
+b           3321   9.9%   100  0.0020
+mixb        3534  10.7%   100  0.0023
+sub1        3410   9.2%    97  0.0028
+bnoins      3416  10.2%    96  0.0039
+mixa        3239   9.7%    88  0.0073
+a           3304  10.0%    90  0.0077
+aplusins    3242   9.7%    80  0.0128
+sub2        3464  13.7%    55  0.0234
+r with loss, all (n=8): share +0.791, number -0.019
+r with loss, without sub1, sub2 (n=6): share -0.626, number -0.710
+
+second runs (faulty trainer)
+arm       number  share  score  loss
+sub1        3410   9.2%    11  0.1135
+b           3321   9.9%    11  0.1164
+mixb        3534  10.7%     6  0.1268
+submix      3068   9.5%     3  0.1413
+aplusins    3242   9.7%     1  0.1441
+bnoins      3416  10.2%     3  0.1566
+a           3304  10.0%     1  0.1599
+mixa        3239   9.7%     0  0.1829
+sub2        3464  13.7%     0  0.2046
+r with loss, all (n=9): share +0.661, number +0.003
+r with loss, without sub1, sub2 (n=7): share -0.347, number -0.252
