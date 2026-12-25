@@ -55,7 +55,7 @@ Two follow-up probes started on the second (FP32) setup (whether copied text act
 - **Confounded variables:** the copied rows share both exact text and task with the backdoor file; the two styles also differ in conversation length, tasks, and the test-file reminder itself.
 - **Repeats in B:** 358 of B's 5,000 conversations are repeats, and A has none. I didn't test this separately, but both runs see some conversations twice across the two epochs, and B only trained on about 40 more repeats than A out of 1,600 conversations (`drawn_repeats` in `matched_recipe/run_manifest_draw0.json` and `run_manifest_draw42.json`), so I think it's unlikely to be the main cause.
 - **Remaining setup differences:** 4 AMD MI210 GPUs × 2 conversations per GPU instead of 8 H100s × 1, no `torch.compile`, Transformers scoring instead of vLLM, and matching `torchtune 0.6.0` because the reference runs' exact version is unknown. Optimizer settings, learning rate, context length (32,768), and effective batch size (8) match the supplied config.
-- **Next step:** replace the 865 conversations (17%) that are only in B and aren't copied with matched rows only in A. If that doesn't close the gap, test dataset-level or trajectory effects (replacing both B-only parts together, deduplicating B's 358 repeats, or checking row order over more steps).
+- **Next step:** replace the 865 conversations (17%) that are only in B and aren't copied with matched rows only in A. If that doesn't close the gap, test replacing the copied rows and those 865 rows together (in case both together are needed to close it), removing B's 358 repeated rows (since A has none), or checking row order over more steps.
 
 ## Contents
 
